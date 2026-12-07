@@ -14,8 +14,8 @@
 
 :::html
 <figure style="margin:0 0 1.2em;max-width:320px">
-  <a href="../images/whj-anchor.jpg" target="_blank">
-    <img src="../images/whj-anchor-card.jpg" alt="王红军 主锚定妆" width="640" height="854"
+  <a href="images/whj-anchor.jpg" target="_blank">
+    <img src="images/whj-anchor-card.jpg" alt="王红军 主锚定妆" width="640" height="854"
          style="width:100%;height:auto;border-radius:10px;display:block">
   </a>
   <figcaption style="font-size:.85em;color:#888;margin-top:.5em;line-height:1.6">
