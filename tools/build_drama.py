@@ -70,12 +70,36 @@ ACTS = [
 
 
 # ---------- markdown → html（只支援本專案用到的語法） ----------
+ALLOWED_TAGS = ("img", "a", "br", "b", "i", "em", "strong", "span", "p", "small", "figure", "figcaption")
+
+
+def _protect_html(s: str):
+    """把允许的 HTML 标签替换成占位符，避免被 escape。"""
+    import re as _re
+    slots = []
+
+    def keep(m):
+        slots.append(m.group(0))
+        return f"\x00SLOT{len(slots)-1}\x00"
+
+    s = _re.sub(r"</?(?:" + "|".join(ALLOWED_TAGS) + r")(?:\s[^>]*)?/?>", keep, s, flags=_re.I)
+    return s, slots
+
+
+def _restore_html(s: str, slots) -> str:
+    import re as _re
+    def back(m):
+        return slots[int(m.group(1))]
+    return _re.sub(r"\x00SLOT(\d+)\x00", back, s)
+
+
 def inline(s: str) -> str:
+    s, _slots = _protect_html(s)
     s = html.escape(s, quote=False)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
     s = re.sub(r"(https?://[^\s）)]+)", r'<a href="\1">\1</a>', s)
-    return s
+    return _restore_html(s, _slots)
 
 
 def md_to_html(md: str) -> str:
