@@ -12,8 +12,17 @@
 
 ### 1. 王红军｜第一男主 · 机构操盘负责人
 
-<a href="../images/whj-anchor.jpg" target="_blank"><img src="../images/whj-anchor-card.jpg" alt="王红军 主锚定妆" style="max-width:300px;width:100%;border-radius:10px;display:block;margin:.2em 0 1em"></a>
-<p class="cnt" style="margin-top:-.6em">主锚定妆（3/4 側）· 生成参数：seed 11002 / denoise 0.42 / 6 步 / dpmpp_sde karras · 点击看大图</p>
+:::html
+<figure style="margin:0 0 1.2em;max-width:320px">
+  <a href="../images/whj-anchor.jpg" target="_blank">
+    <img src="../images/whj-anchor-card.jpg" alt="王红军 主锚定妆" width="640" height="854"
+         style="width:100%;height:auto;border-radius:10px;display:block">
+  </a>
+  <figcaption style="font-size:.85em;color:#888;margin-top:.5em;line-height:1.6">
+    主锚定妆（3/4 側）· seed 11002 / denoise 0.42 · 点击看大图
+  </figcaption>
+</figure>
+:::
 
 | | |
 |---|---|

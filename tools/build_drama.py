@@ -109,6 +109,17 @@ def md_to_html(md: str) -> str:
         ln = lines[i]
         s = ln.rstrip()
 
+        # 原生 HTML 區塊（:::html ... :::）
+        if s.strip() == ":::html":
+            i += 1
+            buf = []
+            while i < len(lines) and lines[i].strip() != ":::":
+                buf.append(lines[i])
+                i += 1
+            i += 1
+            out.append("\n".join(buf))
+            continue
+
         # 代碼塊
         if s.startswith("```"):
             i += 1
