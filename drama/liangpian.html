@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兩條 15 秒樣片的完善方案 · 《股路不歸》短劇改編</title>
+<meta name="description" content="读後感片與成本片的實測診斷與重製腳本：片長、刀數、亮度、字幕、交付規格，含逐段時間碼。">
+<meta property="og:title" content="兩條 15 秒樣片的完善方案 · 《股路不歸》短劇改編">
+<meta property="og:description" content="读後感片與成本片的實測診斷與重製腳本：片長、刀數、亮度、字幕、交付規格，含逐段時間碼。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://judickzhu.github.io/guhai/og.png">
+<meta property="og:url" content="https://judickzhu.github.io/guhai/drama/liangpian.html">
+<meta name="twitter:card" content="summary_large_image">
+<script>var PREFIX = "../";</script>
+<link rel="stylesheet" href="../style.css?v=3">
+<script src="../search-data.js?v=3" defer></script>
+<script src="../auth.js?v=3"></script>
+<script src="../app.js?v=3" defer></script>
+<link rel="stylesheet" href="../dc-sister/dc-sister.css">
+<script src="../dc-sister/iconify-icon.min.js"></script>
+<script src="../dc-sister/kb-data.js?v=22"></script>
+<script src="../dc-sister/zh-map.js"></script>
+<script src="../dc-sister/kb-books.js"></script>
+<script src="../dc-sister/dc-sister.js?v=85"></script>
+<style>
+ main{max-width:920px;margin:0 auto;padding:0 18px 80px}
+ article h1{margin:.6em 0 .3em}
+ article h2{margin-top:1.8em;border-bottom:1px solid var(--line,#e5e5e5);padding-bottom:.3em}
+ article h3{margin-top:1.6em}
+ .tablewrap{overflow-x:auto;margin:1em 0}
+ table{border-collapse:collapse;width:100%;font-size:.92em}
+ th,td{border:1px solid var(--line,#e0e0e0);padding:.5em .6em;vertical-align:top;text-align:left}
+ th{background:rgba(128,128,128,.10);white-space:nowrap}
+ pre.code{background:#14161a;color:#d7e2e8;padding:14px 16px;border-radius:10px;overflow-x:auto;font-size:.85em;line-height:1.5}
+ code{background:rgba(128,128,128,.16);padding:.12em .35em;border-radius:4px;font-size:.92em}
+ blockquote{margin:1em 0;padding:.6em 1em;border-left:3px solid rgba(190,160,70,.8);background:rgba(190,160,70,.08);border-radius:0 8px 8px 0}
+ .video{width:100%;max-width:420px;display:block;margin:1.2em auto;border-radius:12px;background:#000}
+ .kpi{display:flex;flex-wrap:wrap;gap:10px;margin:1.2em 0}
+ .kpi div{flex:1 1 130px;border:1px solid var(--line,#e0e0e0);border-radius:10px;padding:.7em .9em}
+ .kpi b{display:block;font-size:1.35em;line-height:1.2}
+ .kpi span{color:#888;font-size:.85em}
+ .epdone{color:#2e7d32;font-weight:600}
+ .eptodo{color:#999}
+ .dl{line-height:2}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="../index.html">股海雙書</a></div>
+  <nav><a href="../index.html">首頁</a><a href="../chapters/000.html">股路不归問答</a><a href="../phenomena.html">現象索引</a><a href="../checklist.html">自檢表</a><a href="../framework.html">框架</a><a href="../mapping.html">三層映射</a><a href="../acts.html">六幕</a><a href="../gudao/000.html">股道問答</a><a href="../drama/index.html" class=active>短劇改編</a><a href="../dc-kb.html">DC知識庫</a><a href="../kb.html">知識庫檢索</a><a class="switch" href="../orig/index.html" title="切換到原版（尖問＋透答＋照見）">📖 原版</a></nav>
+  <div class="search">
+    <input type="search" id="q" placeholder="搜尋 252 篇問答…" oninput="searchSite(this.value)" autocomplete="off">
+    <div id="search-results"></div>
+  </div>
+  <div class="tools">
+    <button onclick="setSize('s')" title="小字">A-</button>
+    <button onclick="setSize('m')" title="中字">A</button>
+    <button onclick="setSize('l')" title="大字">A+</button>
+    <button onclick="toggleTheme()" title="夜間模式">◐</button>
+  </div>
+</header>
+<main><article>
+<p class="dl"><a href="index.html">← 回短劇改編</a>　·　<a href="src/liangpian-fangan.md" download>下載 Markdown 原檔</a></p>
+<h1>兩條 15 秒樣片的「完善」方案</h1>
+<p>對象：</p>
+<ul><li>片 A《股路不归》读後感与 AI 短剧剧本创作</li><li>片 B 180 集 AI 短剧设备与成本</li></ul>
+<hr>
+<h2>一、兩條片的實測診斷</h2>
+<div class=tablewrap><table><thead><tr><th>指標</th><th>片 A（读後感）</th><th>片 B（成本）</th><th>判斷</th></tr></thead><tbody><tr><td>時長</td><td>15.07 s</td><td>15.07 s</td><td>都太短，撐不住要說的內容</td></tr><tr><td>解析度</td><td>720×1280</td><td>720×1280</td><td>預覽級，交付要 1080×1920</td></tr><tr><td>碼率</td><td>1.93 Mbps</td><td><b>1.44 Mbps</b></td><td>B 偏低</td></tr><tr><td>切點</td><td><b>25 刀 / 平均 0.58 秒</b></td><td><b>5 刀 / 平均 2.51 秒</b></td><td>A 太快碎裂，B 太慢發呆</td></tr><tr><td>亮度</td><td>0.098–0.521（有起伏）</td><td>0.236–0.322（<b>幾乎不動</b>）</td><td>A 有節奏，B 沒有</td></tr><tr><td>可讀文字</td><td><b>只有浮水印</b>；其餘 OCR 得 <code>DCEAIA警</code>、<code>39S88</code>、<code>0ASS5</code>、<code>ASLC</code></td><td><b>只有浮水印</b>；數字 <code>3.85/1.55/2.65/286/206</code></td><td><b>兩條片的字都是假的</b></td></tr></tbody></table></div>
+<h3>一句話診斷</h3>
+<blockquote><b>A 的問題是「太快」——25 刀／0.58 秒，像卡點閃屏，沒有一顆鏡頭站得住。</b><br><b>B 的問題是「太慢」——5 刀／2.5 秒，像 PPT 唸稿，全片亮度不動。</b><br><b>兩條共同的問題是「字是假的」——觀眾讀不到任何一個想傳達的資訊。</b></blockquote>
+<hr>
+<h2>二、完善的三條原則（兩條片共用）</h2>
+<h3>原則 1｜字必須是真的</h3>
+<p>成本片全部價值在數字；读後感片全部價值在句子。而 AI 把兩者都畫成了花紋。</p>
+<p><b>做法：AI 只生成底圖（桌面、機房、剪輯介面、城市），所有數字／表頭／句子／片名，後期疊。</b></p>
+<p>一句話記住：<b>畫面可以生成，資訊不能生成。</b></p>
+<h3>原則 2｜每一刀都要有「為什麼這時切」</h3>
+<ul><li>A 現在 25 刀，是為了「快」，不是為了「說」。</li><li>B 現在 5 刀，是為了「穩」，不是為了「說」。</li></ul>
+<p><b>正確做法：一刀對應一個資訊點。</b> 15 秒講 3 件事，就切 3 組、每組內部再切 2–3 刀，總數 9–12 刀，平均 1.2–1.7 秒。</p>
+<h3>原則 3｜亮度要有一條曲線</h3>
+<p>B 全片同一灰（0.236–0.322），眼睛沒有落點。</p>
+<p><b>每一段給一個光變；「關鍵數字出現」那一秒，給一次閃白或壓暗。</b></p>
+<hr>
+<h2>三、片 A｜读後感与剧本创作（重製腳本）</h2>
+<p><b>定位</b>：內容片，不是特效片。目的是<b>讓人相信「這部劇值得拍」</b>。</p>
+<p><b>結構改法</b>：從「25 刀快剪」改成「3 段 × 每段 5 秒」。</p>
+<h3>段 1｜0.0–5.0｜它講什麼（不講 K 線，講人）</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>字幕（後期）</th></tr></thead><tbody><tr><td>0.0–1.2</td><td>黃土溝壑，風沙（大遠景，俯衝）</td><td>—</td></tr><tr><td>1.2–2.4</td><td>硬切：黑暗操盤室，一根手指按下鍵</td><td>—</td></tr><tr><td>2.4–3.6</td><td>側臉，螢幕冷光切出硬邊緣</td><td><b>「一九九二年。上海。」</b></td></tr><tr><td>3.6–5.0</td><td>空窯洞，炕上一件補丁褂</td><td><b>「一個農民的兒子，走進了股市。」</b></td></tr></tbody></table></div>
+<p><b>音效</b>：風聲在切點驟停 3 幀 → 報單器「叮」→ 全靜。</p>
+<h3>段 2｜5.0–10.0｜它要說什麼（一句話）</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>字幕</th></tr></thead><tbody><tr><td>5.0–6.5</td><td>散戶大廳，高角度監控視角，一片紅</td><td>—</td></tr><tr><td>6.5–8.0</td><td>一只攥著磨毛存摺的手</td><td><b>「她拿的是養老錢。」</b></td></tr><tr><td>8.0–10.0</td><td>玻璃牆前，他只有自己的倒影</td><td><b>「他知道。但他只能放慢一點。」</b></td></tr></tbody></table></div>
+<h3>段 3｜10.0–15.0｜它是什麼（定位）</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>字幕</th></tr></thead><tbody><tr><td>10.0–12.0</td><td>操盤室全景，幾十塊屏，人很小</td><td>—</td></tr><tr><td>12.0–13.5</td><td>黑底</td><td><b>「180 集 × 3 分鐘」</b></td></tr><tr><td>13.5–15.0</td><td>黑底</td><td><b>「《股路不归》｜ 全剧所有金融情节均为艺术虚构」</b></td></tr></tbody></table></div>
+<p><b>音效</b>：一個鋼琴單音（只一個音，落在存摺那顆）。</p>
+<p><b>總刀數：11 刀／平均 1.37 秒。</b></p>
+<hr>
+<h2>四、片 B｜設備與成本（重製腳本）</h2>
+<p><b>定位</b>：說服片。目的是<b>讓資方相信「180 集做得到、算得過來」</b>。</p>
+<p><b>結構改法</b>：從「5 刀唸稿」改成「鉤子 → 三段拆解 → 總數」。</p>
+<h3>段 1｜0.0–2.0｜鉤子：先砸一個數字</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>數字（後期，跳數動畫）</th></tr></thead><tbody><tr><td>0.0–2.0</td><td>全黑 → 一點光 → 數字衝出</td><td><b>「180 集」</b>（0→180 跳 0.6 秒）</td></tr></tbody></table></div>
+<p><b>這一刀是全片的門面。沒有鉤子的成本片，沒人看完。</b></p>
+<h3>段 2｜2.0–7.0｜三格並列：錢花在哪</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>文字</th></tr></thead><tbody><tr><td>2.0–3.7</td><td>機房／顯卡陣列（橫移）</td><td><b>算力</b>　¥＿＿／集</td></tr><tr><td>3.7–5.3</td><td>一張桌子，兩個人，四塊屏（固定）</td><td><b>人力</b>　＿人 × ＿月</td></tr><tr><td>5.3–7.0</td><td>剪輯介面、音軌、字幕軌（俯拍）</td><td><b>後期</b>　＿小時／集</td></tr></tbody></table></div>
+<p><b>三格用同一套版式</b>：左對齊、同一字號、同一顏色。<b>統一比好看重要。</b></p>
+<h3>段 3｜7.0–11.0｜對比：傳統 vs 這套流程</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>文字</th></tr></thead><tbody><tr><td>7.0–9.0</td><td>左右分屏：左邊劇組十幾人，右邊兩三個人</td><td><b>傳統劇組 → ＿人／集</b>&lt;br&gt;<b>這套流程 → ＿人／集</b></td></tr><tr><td>9.0–11.0</td><td>數字從左跳到右（動畫）</td><td><b>單集成本：¥＿＿ → ¥＿＿</b></td></tr></tbody></table></div>
+<h3>段 4｜11.0–13.5｜總數上跳</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>數字</th></tr></thead><tbody><tr><td>11.0–13.5</td><td>黑底，數字一路累加</td><td><b>180 集 合計 ¥＿＿＿</b>（0→總數，2.2 秒）</td></tr></tbody></table></div>
+<p><b>閃白一次，落在總數停下那一刻。</b></p>
+<h3>段 5｜13.5–15.0｜收尾</h3>
+<div class=tablewrap><table><thead><tr><th>時</th><th>畫面</th><th>文字</th></tr></thead><tbody><tr><td>13.5–15.0</td><td>黑底，一行小字</td><td><b>「以上為實際核算，可逐項對帳。」</b></td></tr></tbody></table></div>
+<p><b>總刀數：12 刀／平均 1.25 秒。</b></p>
+<hr>
+<h2>五、兩條片的交付規格（同一套）</h2>
+<div class=tablewrap><table><thead><tr><th>項目</th><th>規格</th></tr></thead><tbody><tr><td>解析度</td><td>1080×1920（生成可用 720×1280，後期超分）</td></tr><tr><td>幀率</td><td>24 fps</td></tr><tr><td>碼率</td><td>≥ 8 Mbps</td></tr><tr><td>音頻</td><td>48kHz / 24bit，−16 LUFS</td></tr><tr><td>字幕安全區</td><td>底部 18%（平台 UI 吃掉 15%）</td></tr><tr><td>浮水印</td><td><b>必須換成自有品牌條</b>，或使用無浮水印方案</td></tr><tr><td>字體</td><td>標題：思源宋體 Heavy；數字：等寬（DIN／Roboto Mono）</td></tr></tbody></table></div>
+<hr>
+<h2>六、投喂順序</h2>
+<ol><li><b>先出底圖，不出字</b>（AI 生成時 prompt 必須帶 <code>no text, no letters, no numbers, no watermark</code>）</li><li><b>後期疊字</b>（Figma 或 AE，做一套模板，兩條片共用）</li><li><b>數字動畫</b>（跳數，0.6–2.2 秒）</li><li><b>混音</b>，壓 −16 LUFS</li><li><b>過驗收</b>：逐幀確認（a）沒有一顆鏡頭的字是 AI 畫的（b）沒有一刀超過 2 秒（c）關鍵數字出現時有光變</li></ol>
+<hr>
+<h2>七、我還需要你給的（做 B 片必需）</h2>
+<div class=tablewrap><table><thead><tr><th>#</th><th>數字</th><th>用途</th></tr></thead><tbody><tr><td>1</td><td>單集算力成本（幾次生成 × 單價）</td><td>段 2 第一格</td></tr><tr><td>2</td><td>人力（幾人 × 幾月 × 月薪區間）</td><td>段 2 第二格</td></tr><tr><td>3</td><td>後期工時（配音／字幕／剪輯／合成，單集）</td><td>段 2 第三格</td></tr><tr><td>4</td><td>傳統劇組單集人力對照</td><td>段 3 左邊</td></tr></tbody></table></div>
+<p><b>有了這四個數字，片 B 就是一條能拿去談錢的片子；沒有這四個數字，它只能是一條氣氛片。</b></p>
+</article></main>
+<footer>
+  <p>原著：王新平　·　整理：南嗥</p>
+  <p>免責與合規：本內容為對王新平《股路不归》《股道》的解讀與教學整理，非投資建議；劇本與分鏡為藝術虛構，所有交易情節不構成任何投資建議，請勿模仿。投資有風險，入市須謹慎。</p>
+</footer>
+</body>
+</html>
