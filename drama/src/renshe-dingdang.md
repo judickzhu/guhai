@@ -13,15 +13,13 @@
 ### 1. 王红军｜第一男主 · 机构操盘负责人
 
 :::html
-<figure style="margin:0 0 1.2em;max-width:320px">
-  <a href="images/whj-anchor.jpg" target="_blank">
-    <img src="images/whj-anchor-card.jpg" alt="王红军 主锚定妆" width="640" height="854"
-         style="width:100%;height:auto;border-radius:10px;display:block">
-  </a>
-  <figcaption style="font-size:.85em;color:#888;margin-top:.5em;line-height:1.6">
-    主锚定妆（3/4 側）· seed 11002 / denoise 0.42 · 点击看大图
-  </figcaption>
-</figure>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:.2em 0 .5em">
+  <a href="images/whj-01.jpg" target="_blank"><img src="images/whj-01.jpg" alt="王红军 定妆照 1" style="width:100%;height:auto;border-radius:8px;display:block"></a>
+  <a href="images/whj-02.jpg" target="_blank"><img src="images/whj-02.jpg" alt="王红军 定妆照 2" style="width:100%;height:auto;border-radius:8px;display:block"></a>
+  <a href="images/whj-03.jpg" target="_blank"><img src="images/whj-03.jpg" alt="王红军 定妆照 3" style="width:100%;height:auto;border-radius:8px;display:block"></a>
+  <a href="images/whj-04.jpg" target="_blank"><img src="images/whj-04.jpg" alt="王红军 定妆照 4" style="width:100%;height:auto;border-radius:8px;display:block"></a>
+</div>
+<p style="font-size:.85em;color:#888;margin:0 0 1em">定妆照四张（点击单张看大图）</p>
 :::
 
 | | |
