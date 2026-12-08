@@ -340,7 +340,9 @@ def build_index() -> str:
 <b>第 9 集</b>　<a href="ju009.html">父子爐前憶股潮</a>　·　<a href="src/juben/009-ju.md">md</a><br>
 <b>第 10 集</b>　<a href="ju010.html">煤油燈下話滄桑</a>　·　<a href="src/juben/010-ju.md">md</a><br>
 <b>第 11 集</b>　<a href="ju011.html">村口別父赴股海</a>　·　<a href="src/juben/011-ju.md">md</a><br>
-<b>第 12 集</b>　<a href="ju012.html">萬人搶籌我獨清</a>　·　<a href="src/juben/012-ju.md">md</a>
+<b>第 12 集</b>　<a href="ju012.html">萬人搶籌我獨清</a>　·　<a href="src/juben/012-ju.md">md</a><br>
+<b>第 13 集</b>　<a href="ju013.html">跳空驚瀾獨醒時</a>　·　<a href="src/juben/013-ju.md">md</a><br>
+<b>第 14 集</b>　<a href="ju014.html">股海虛火 K 線涼</a>　·　<a href="src/juben/014-ju.md">md</a>
 </p>
 
 <h2>人物定檔表 V1.0（鎖死版）</h2>
@@ -452,6 +454,12 @@ MD_PAGES = [
     ("juben/009-ju.md", "ju009.html",
      "第 9 集〈父子爐前憶股潮〉對白劇本 · 《股路不歸》短劇改編",
      "他給父親擀麵；460 點、三大救市、600 點野馬；「你必須作出還要漲 1000 點的架勢」；收在兩碗麵。"),
+    ("juben/013-ju.md", "ju013.html",
+     "第 13 集〈跳空驚瀾獨醒時〉對白劇本 · 《股路不歸》短劇改編",
+     "咖啡館裡的爭論：他成局外人；「我們就是操縱市場價格的人」；報紙傳言；第四個跳空缺口；足球裁判的比喻。"),
+    ("juben/014-ju.md", "ju014.html",
+     "第 14 集〈股海虛火 K 線涼〉對白劇本 · 《股路不歸》短劇改編",
+     "缺口、上影線、縮量；買進櫃檯人擠人、賣出櫃檯沒人；K 線來自日本米市；「中國古代哲學」。"),
     ("juben/011-ju.md", "ju011.html",
      "第 11 集〈村口別父赴股海〉對白劇本 · 《股路不歸》短劇改編",
      "全劇情感最重的一集：挑水、喜鵲、姐姐的燒餅、父親送他到村口哭；收在「天天在村口看」。"),
