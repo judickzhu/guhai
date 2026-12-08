@@ -325,146 +325,206 @@ def build_index() -> str:
 兩片共同的問題是「字是假的」——附逐段時間碼、刀數、亮度曲線與交付規格。</p>
 <p class="dl"><a href="liangpian.html">→ 進入完善方案</a>　·　<a href="src/liangpian-fangan.md">Markdown</a></p>
 
-<h2>对白剧本（按原著逐回改编）</h2>
-<p>180 集 × 3 分鐘，<b>一回一集</b>，每集都標明對應原著哪一回、哪些原句。
-格式：劇本式（場次／景／動作／對白／括號提示），保留原著第一人稱自白，畫外音＋對白並用。</p>
+<h2>180 集對白劇本（全集）</h2>
+<p>180 集 × 3 分鐘豎屏，<b>一集一檔</b>。每集都是可拍攝的劇本：場次／景／特寫／對白／畫外音／括號提示，集首附「本集人物卡調用」，集末附取捨與改動說明。其中 <b>34 集</b>逐字改編自原著 130 回（集內標明〈原著依據〉原句），<b>146 集</b>為原創段（按人物定檔表創作，接續骨架）。</p>
+<details open><summary>第一篇 離塬入城・人工坐莊　第 1–30 集（30 集）</summary>
 <p class="dl">
-<b>第 1 集</b>　<a href="ju001.html">夢繞股海冬夜長</a>　·　<a href="src/juben/001-ju.md">md</a><br>
-<b>第 2 集</b>　<a href="ju002.html">股海滄桑見浮沉</a>　·　<a href="src/juben/002-ju.md">md</a><br>
-<b>第 3 集</b>　<a href="ju003.html">衡山夜半叉頭聲</a>　·　<a href="src/juben/003-ju.md">md</a><br>
-<b>第 4 集</b>　<a href="ju004.html">股海冬深憶故牛</a>　·　<a href="src/juben/004-ju.md">md</a><br>
-<b>第 5 集</b>　<a href="ju005.html">心戰股海憶父恩</a>　·　<a href="src/juben/005-ju.md">md</a><br>
-<b>第 6 集</b>　<a href="ju006.html">峰巔收韁身自輕</a>　·　<a href="src/juben/006-ju.md">md</a><br>
-<b>第 7 集</b>　<a href="ju007.html">除夕股海話歸程</a>　·　<a href="src/juben/007-ju.md">md</a><br>
-<b>第 8 集</b>　<a href="ju008.html">雪夜歸鄉思股海</a>　·　<a href="src/juben/008-ju.md">md</a><br>
-<b>第 9 集</b>　<a href="ju009.html">父子爐前憶股潮</a>　·　<a href="src/juben/009-ju.md">md</a><br>
-<b>第 10 集</b>　<a href="ju010.html">煤油燈下話滄桑</a>　·　<a href="src/juben/010-ju.md">md</a><br>
-<b>第 11 集</b>　<a href="ju011.html">村口別父赴股海</a>　·　<a href="src/juben/011-ju.md">md</a><br>
-<b>第 12 集</b>　<a href="ju012.html">萬人搶籌我獨清</a>　·　<a href="src/juben/012-ju.md">md</a><br>
-<b>第 13 集</b>　<a href="ju013.html">跳空驚瀾獨醒時</a>　·　<a href="src/juben/013-ju.md">md</a><br>
-<b>第 14 集</b>　<a href="ju014.html">股海虛火 K 線涼</a>　·　<a href="src/juben/014-ju.md">md</a><br>
-</p>
-<details><summary>展開第 15–130 集（116 集）</summary>
+<b>第 1 集</b>　<a href="gb001.html">刀已入手</a>　·　<a href="src/juben180/001-ju.md">md</a><br>
+<b>第 2 集</b>　<a href="gb002.html">授权</a>　<span class="tag">原創</span>　·　<a href="src/juben180/002-ju.md">md</a><br>
+<b>第 3 集</b>　<a href="gb003.html">第一笔试单</a>　·　<a href="src/juben180/003-ju.md">md</a><br>
+<b>第 4 集</b>　<a href="gb004.html">山子的亏损一课</a>　<span class="tag">原創</span>　·　<a href="src/juben180/004-ju.md">md</a><br>
+<b>第 5 集</b>　<a href="gb005.html">稽查的灯亮了</a>　<span class="tag">原創</span>　·　<a href="src/juben180/005-ju.md">md</a><br>
+<b>第 6 集</b>　<a href="gb006.html">盤感</a>　·　<a href="src/juben180/006-ju.md">md</a><br>
+<b>第 7 集</b>　<a href="gb007.html">阿婆</a>　·　<a href="src/juben180/007-ju.md">md</a><br>
+<b>第 8 集</b>　<a href="gb008.html">浮盈</a>　·　<a href="src/juben180/008-ju.md">md</a><br>
+<b>第 9 集</b>　<a href="gb009.html">上门</a>　<span class="tag">原創</span>　·　<a href="src/juben180/009-ju.md">md</a><br>
+<b>第 10 集</b>　<a href="gb010.html">派發</a>　·　<a href="src/juben180/010-ju.md">md</a><br>
+<b>第 11 集</b>　<a href="gb011.html">他早就知道</a>　·　<a href="src/juben180/011-ju.md">md</a><br>
+<b>第 12 集</b>　<a href="gb012.html">愈罰愈留</a>　<span class="tag">原創</span>　·　<a href="src/juben180/012-ju.md">md</a><br>
+<b>第 13 集</b>　<a href="gb013.html">別賺夜里睡不著的錢</a>　·　<a href="src/juben180/013-ju.md">md</a><br>
+<b>第 14 集</b>　<a href="gb014.html">一碗麵</a>　·　<a href="src/juben180/014-ju.md">md</a><br>
+<b>第 15 集</b>　<a href="gb015.html">谈判桌</a>　<span class="tag">原創</span>　·　<a href="src/juben180/015-ju.md">md</a><br>
+<b>第 16 集</b>　<a href="gb016.html">懂殺戮，不等於選擇殺戮</a>　·　<a href="src/juben180/016-ju.md">md</a><br>
+<b>第 17 集</b>　<a href="gb017.html">利空之夜</a>　·　<a href="src/juben180/017-ju.md">md</a><br>
+<b>第 18 集</b>　<a href="gb018.html">第一筆錢</a>　·　<a href="src/juben180/018-ju.md">md</a><br>
+<b>第 19 集</b>　<a href="gb019.html">反向佈局</a>　·　<a href="src/juben180/019-ju.md">md</a><br>
+<b>第 20 集</b>　<a href="gb020.html">罗网</a>　<span class="tag">原創</span>　·　<a href="src/juben180/020-ju.md">md</a><br>
+<b>第 21 集</b>　<a href="gb021.html">隔著玻璃</a>　·　<a href="src/juben180/021-ju.md">md</a><br>
+<b>第 22 集</b>　<a href="gb022.html">人的极限</a>　<span class="tag">原創</span>　·　<a href="src/juben180/022-ju.md">md</a><br>
+<b>第 23 集</b>　<a href="gb023.html">尖刀与安全带</a>　<span class="tag">原創</span>　·　<a href="src/juben180/023-ju.md">md</a><br>
+<b>第 24 集</b>　<a href="gb024.html">两条路</a>　<span class="tag">原創</span>　·　<a href="src/juben180/024-ju.md">md</a><br>
+<b>第 25 集</b>　<a href="gb025.html">软肋</a>　<span class="tag">原創</span>　·　<a href="src/juben180/025-ju.md">md</a><br>
+<b>第 26 集</b>　<a href="gb026.html">離場窗口</a>　·　<a href="src/juben180/026-ju.md">md</a><br>
+<b>第 27 集</b>　<a href="gb027.html">撤资</a>　<span class="tag">原創</span>　·　<a href="src/juben180/027-ju.md">md</a><br>
+<b>第 28 集</b>　<a href="gb028.html">埋雷</a>　<span class="tag">原創</span>　·　<a href="src/juben180/028-ju.md">md</a><br>
+<b>第 29 集</b>　<a href="gb029.html">看見那個人</a>　·　<a href="src/juben180/029-ju.md">md</a><br>
+<b>第 30 集</b>　<a href="gb030.html">第一篇收束·第一笔大钱</a>　<span class="tag">原創</span>　·　<a href="src/juben180/030-ju.md">md</a><br>
+</p></details>
+<details><summary>第二篇 數智啟元・風暴誕生　第 31–60 集（30 集）</summary>
 <p class="dl">
-<b>第 15 集</b>　<a href="ju015.html">回光返照梦难眠</a>　·　<a href="src/juben/015-ju.md">md</a><br>
-<b>第 16 集</b>　<a href="ju016.html">密谋托市夜深沉</a>　·　<a href="src/juben/016-ju.md">md</a><br>
-<b>第 17 集</b>　<a href="ju017.html">夜设奇局梦白发</a>　·　<a href="src/juben/017-ju.md">md</a><br>
-<b>第 18 集</b>　<a href="ju018.html">杀手整装布陷阱</a>　·　<a href="src/juben/018-ju.md">md</a><br>
-<b>第 19 集</b>　<a href="ju019.html">暗涌浙资夜梦惊</a>　·　<a href="src/juben/019-ju.md">md</a><br>
-<b>第 20 集</b>　<a href="ju020.html">破千五布连环计</a>　·　<a href="src/juben/020-ju.md">md</a><br>
-<b>第 21 集</b>　<a href="ju021.html">断珠惊魂沪上夜</a>　·　<a href="src/juben/021-ju.md">md</a><br>
-<b>第 22 集</b>　<a href="ju022.html">灯红酒绿夜筹谋</a>　·　<a href="src/juben/022-ju.md">md</a><br>
-<b>第 23 集</b>　<a href="ju023.html">晨筹低吸午砸盘</a>　·　<a href="src/juben/023-ju.md">md</a><br>
-<b>第 24 集</b>　<a href="ju024.html">驚魂周五急出倉</a>　·　<a href="src/juben/024-ju.md">md</a><br>
-<b>第 25 集</b>　<a href="ju025.html">黃昏出盡滿倉愁</a>　·　<a href="src/juben/025-ju.md">md</a><br>
-<b>第 26 集</b>　<a href="ju026.html">酒酣论股测人心</a>　·　<a href="src/juben/026-ju.md">md</a><br>
-<b>第 27 集</b>　<a href="ju027.html">酒吧夜話全民兵</a>　·　<a href="src/juben/027-ju.md">md</a><br>
-<b>第 28 集</b>　<a href="ju028.html">苦咖座中听涨声</a>　·　<a href="src/juben/028-ju.md">md</a><br>
-<b>第 29 集</b>　<a href="ju029.html">钟鸣惊梦停报单</a>　·　<a href="src/juben/029-ju.md">md</a><br>
-<b>第 30 集</b>　<a href="ju030.html">哀乐忆父股海愁</a>　·　<a href="src/juben/030-ju.md">md</a><br>
-<b>第 31 集</b>　<a href="ju031.html">夜听人言谋退路</a>　·　<a href="src/juben/031-ju.md">md</a><br>
-<b>第 32 集</b>　<a href="ju032.html">冬晨股海起波澜</a>　·　<a href="src/juben/032-ju.md">md</a><br>
-<b>第 33 集</b>　<a href="ju033.html">笑看資潮逐浪高</a>　·　<a href="src/juben/033-ju.md">md</a><br>
-<b>第 34 集</b>　<a href="ju034.html">春野爭田悟股場</a>　·　<a href="src/juben/034-ju.md">md</a><br>
-<b>第 35 集</b>　<a href="ju035.html">卅点低开梦碎时</a>　·　<a href="src/juben/035-ju.md">md</a><br>
-<b>第 36 集</b>　<a href="ju036.html">股海翻云出货忙</a>　·　<a href="src/juben/036-ju.md">md</a><br>
-<b>第 37 集</b>　<a href="ju037.html">独倚阳台望寒星</a>　·　<a href="src/juben/037-ju.md">md</a><br>
-<b>第 38 集</b>　<a href="ju038.html">狼来三唤人犹醉</a>　·　<a href="src/juben/038-ju.md">md</a><br>
-<b>第 39 集</b>　<a href="ju039.html">诱多砸盘路不归</a>　·　<a href="src/juben/039-ju.md">md</a><br>
-<b>第 40 集</b>　<a href="ju040.html">跌市拉红戏众生</a>　·　<a href="src/juben/040-ju.md">md</a><br>
-<b>第 41 集</b>　<a href="ju041.html">三震急抛哀乐眠</a>　·　<a href="src/juben/041-ju.md">md</a><br>
-<b>第 42 集</b>　<a href="ju042.html">红盘如饵钓浮沉</a>　·　<a href="src/juben/042-ju.md">md</a><br>
-<b>第 43 集</b>　<a href="ju043.html">哀乐低回股海长</a>　·　<a href="src/juben/043-ju.md">md</a><br>
-<b>第 44 集</b>　<a href="ju044.html">砸破千二誘眾生</a>　·　<a href="src/juben/044-ju.md">md</a><br>
-<b>第 45 集</b>　<a href="ju045.html">千点疯涨血雨腥</a>　·　<a href="src/juben/045-ju.md">md</a><br>
-<b>第 46 集</b>　<a href="ju046.html">血雨腥风葬股魂</a>　·　<a href="src/juben/046-ju.md">md</a><br>
-<b>第 47 集</b>　<a href="ju047.html">哀曲繞梁夜謀深</a>　·　<a href="src/juben/047-ju.md">md</a><br>
-<b>第 48 集</b>　<a href="ju048.html">静安寺前股海潮</a>　·　<a href="src/juben/048-ju.md">md</a><br>
-<b>第 49 集</b>　<a href="ju049.html">破千四陽線如刀</a>　·　<a href="src/juben/049-ju.md">md</a><br>
-<b>第 50 集</b>　<a href="ju050.html">晴日高开暗出货</a>　·　<a href="src/juben/050-ju.md">md</a><br>
-<b>第 51 集</b>　<a href="ju051.html">哀乐声中别股海</a>　·　<a href="src/juben/051-ju.md">md</a><br>
-<b>第 52 集</b>　<a href="ju052.html">海畔觀潮識盈虛</a>　·　<a href="src/juben/052-ju.md">md</a><br>
-<b>第 53 集</b>　<a href="ju053.html">卸甲收官看众生</a>　·　<a href="src/juben/053-ju.md">md</a><br>
-<b>第 54 集</b>　<a href="ju054.html">口脂书血记归期</a>　·　<a href="src/juben/054-ju.md">md</a><br>
-<b>第 55 集</b>　<a href="ju055.html">独饮还乡步夜山</a>　·　<a href="src/juben/055-ju.md">md</a><br>
-<b>第 56 集</b>　<a href="ju056.html">山道夜話憶童年</a>　·　<a href="src/juben/056-ju.md">md</a><br>
-<b>第 57 集</b>　<a href="ju057.html">别却青苗入市寒</a>　·　<a href="src/juben/057-ju.md">md</a><br>
-<b>第 58 集</b>　<a href="ju058.html">山村歸途念姐恩</a>　·　<a href="src/juben/058-ju.md">md</a><br>
-<b>第 59 集</b>　<a href="ju059.html">村口望断慈父影</a>　·　<a href="src/juben/059-ju.md">md</a><br>
-<b>第 60 集</b>　<a href="ju060.html">黄浦江畔夜布局</a>　·　<a href="src/juben/060-ju.md">md</a><br>
-<b>第 61 集</b>　<a href="ju061.html">暗燈哀樂布虛實</a>　·　<a href="src/juben/061-ju.md">md</a><br>
-<b>第 62 集</b>　<a href="ju062.html">股海翻雲夜獨行</a>　·　<a href="src/juben/062-ju.md">md</a><br>
-<b>第 63 集</b>　<a href="ju063.html">月临黄浦夜藏锋</a>　·　<a href="src/juben/063-ju.md">md</a><br>
-<b>第 64 集</b>　<a href="ju064.html">谣风催涨暗抛筹</a>　·　<a href="src/juben/064-ju.md">md</a><br>
-<b>第 65 集</b>　<a href="ju065.html">哀乐涤心探虚实</a>　·　<a href="src/juben/065-ju.md">md</a><br>
-<b>第 66 集</b>　<a href="ju066.html">股海沉浮一碗麵</a>　·　<a href="src/juben/066-ju.md">md</a><br>
-<b>第 67 集</b>　<a href="ju067.html">夜宴谋成独怅然</a>　·　<a href="src/juben/067-ju.md">md</a><br>
-<b>第 68 集</b>　<a href="ju068.html">冲高回落山洪近</a>　·　<a href="src/juben/068-ju.md">md</a><br>
-<b>第 69 集</b>　<a href="ju069.html">股海孤眠听妄言</a>　·　<a href="src/juben/069-ju.md">md</a><br>
-<b>第 70 集</b>　<a href="ju070.html">酒醒麻局悟股机</a>　·　<a href="src/juben/070-ju.md">md</a><br>
-<b>第 71 集</b>　<a href="ju071.html">鹤颈折时千点寒</a>　·　<a href="src/juben/071-ju.md">md</a><br>
-<b>第 72 集</b>　<a href="ju072.html">申江夜筹护千点</a>　·　<a href="src/juben/072-ju.md">md</a><br>
-<b>第 73 集</b>　<a href="ju073.html">寒夜谋破千点关</a>　·　<a href="src/juben/073-ju.md">md</a><br>
-<b>第 74 集</b>　<a href="ju074.html">千点失守老妪惊</a>　·　<a href="src/juben/074-ju.md">md</a><br>
-<b>第 75 集</b>　<a href="ju075.html">静安寺前泪染襟</a>　·　<a href="src/juben/075-ju.md">md</a><br>
-<b>第 76 集</b>　<a href="ju076.html">哀乐声中谋千点</a>　·　<a href="src/juben/076-ju.md">md</a><br>
-<b>第 77 集</b>　<a href="ju077.html">双阴如碑血未干</a>　·　<a href="src/juben/077-ju.md">md</a><br>
-<b>第 78 集</b>　<a href="ju078.html">谣传救市股海惊</a>　·　<a href="src/juben/078-ju.md">md</a><br>
-<b>第 79 集</b>　<a href="ju079.html">洗盘建仓雨转晴</a>　·　<a href="src/juben/079-ju.md">md</a><br>
-<b>第 80 集</b>　<a href="ju080.html">夜雨江湖谋冷暖</a>　·　<a href="src/juben/080-ju.md">md</a><br>
-<b>第 81 集</b>　<a href="ju081.html">股评喧嚣人独醒</a>　·　<a href="src/juben/081-ju.md">md</a><br>
-<b>第 82 集</b>　<a href="ju082.html">自拉自唱建仓难</a>　·　<a href="src/juben/082-ju.md">md</a><br>
-<b>第 83 集</b>　<a href="ju083.html">温水煮蛙破僵局</a>　·　<a href="src/juben/083-ju.md">md</a><br>
-<b>第 84 集</b>　<a href="ju084.html">静水藏锋守盘局</a>　·　<a href="src/juben/084-ju.md">md</a><br>
-<b>第 85 集</b>　<a href="ju085.html">万骨功成独怅然</a>　·　<a href="src/juben/085-ju.md">md</a><br>
-<b>第 86 集</b>　<a href="ju086.html">弄堂独行闻雪崩</a>　·　<a href="src/juben/086-ju.md">md</a><br>
-<b>第 87 集</b>　<a href="ju087.html">地量收阳蓄深机</a>　·　<a href="src/juben/087-ju.md">md</a><br>
-<b>第 88 集</b>　<a href="ju088.html">拉抬打压测浮沉</a>　·　<a href="src/juben/088-ju.md">md</a><br>
-<b>第 89 集</b>　<a href="ju089.html">孤影临江谋决战</a>　·　<a href="src/juben/089-ju.md">md</a><br>
-<b>第 90 集</b>　<a href="ju090.html">第九十一回</a>　·　<a href="src/juben/090-ju.md">md</a><br>
-<b>第 91 集</b>　<a href="ju091.html">醉醒思亲对股潮</a>　·　<a href="src/juben/091-ju.md">md</a><br>
-<b>第 92 集</b>　<a href="ju092.html">蛇夢縈心股海狂</a>　·　<a href="src/juben/092-ju.md">md</a><br>
-<b>第 93 集</b>　<a href="ju093.html">人氣如潮人將散</a>　·　<a href="src/juben/093-ju.md">md</a><br>
-<b>第 94 集</b>　<a href="ju094.html">砸盘洗筹隐忧长</a>　·　<a href="src/juben/094-ju.md">md</a><br>
-<b>第 95 集</b>　<a href="ju095.html">惊涛股海孤舟撑</a>　·　<a href="src/juben/095-ju.md">md</a><br>
-<b>第 96 集</b>　<a href="ju096.html">衡山夜酌定沉浮</a>　·　<a href="src/juben/096-ju.md">md</a><br>
-<b>第 97 集</b>　<a href="ju097.html">独斟哀乐夜未央</a>　·　<a href="src/juben/097-ju.md">md</a><br>
-<b>第 98 集</b>　<a href="ju098.html">满城喊涨我独抛</a>　·　<a href="src/juben/098-ju.md">md</a><br>
-<b>第 99 集</b>　<a href="ju099.html">情义冲天收长阳</a>　·　<a href="src/juben/099-ju.md">md</a><br>
-<b>第 100 集</b>　<a href="ju100.html">冷雨操盘杀机藏</a>　·　<a href="src/juben/100-ju.md">md</a><br>
-<b>第 101 集</b>　<a href="ju101.html">翻云覆雨股海惊</a>　·　<a href="src/juben/101-ju.md">md</a><br>
-<b>第 102 集</b>　<a href="ju102.html">股海危局谋砥柱</a>　·　<a href="src/juben/102-ju.md">md</a><br>
-<b>第 103 集</b>　<a href="ju103.html">豪饮释嫌谋退兵</a>　·　<a href="src/juben/103-ju.md">md</a><br>
-<b>第 104 集</b>　<a href="ju104.html">千金一诺转头空</a>　·　<a href="src/juben/104-ju.md">md</a><br>
-<b>第 105 集</b>　<a href="ju105.html">蓝筹初兴股海波</a>　·　<a href="src/juben/105-ju.md">md</a><br>
-<b>第 106 集</b>　<a href="ju106.html">雪崩驚魂鎖局深</a>　·　<a href="src/juben/106-ju.md">md</a><br>
-<b>第 107 集</b>　<a href="ju107.html">噩梦惊魂筹大计</a>　·　<a href="src/juben/107-ju.md">md</a><br>
-<b>第 108 集</b>　<a href="ju108.html">红房夜宴谋推涨</a>　·　<a href="src/juben/108-ju.md">md</a><br>
-<b>第 109 集</b>　<a href="ju109.html">夜阑把盏话浮沉</a>　·　<a href="src/juben/109-ju.md">md</a><br>
-<b>第 110 集</b>　<a href="ju110.html">股海屠牛夜话长</a>　·　<a href="src/juben/110-ju.md">md</a><br>
-<b>第 111 集</b>　<a href="ju111.html">十字星照人间路</a>　·　<a href="src/juben/111-ju.md">md</a><br>
-<b>第 112 集</b>　<a href="ju112.html">夜读红楼悟机心</a>　·　<a href="src/juben/112-ju.md">md</a><br>
-<b>第 113 集</b>　<a href="ju113.html">浴读红楼悟杀机</a>　·　<a href="src/juben/113-ju.md">md</a><br>
-<b>第 114 集</b>　<a href="ju114.html">砸盘惊魂洗浮筹</a>　·　<a href="src/juben/114-ju.md">md</a><br>
-<b>第 115 集</b>　<a href="ju115.html">夜宿水乡听蛙声</a>　·　<a href="src/juben/115-ju.md">md</a><br>
-<b>第 116 集</b>　<a href="ju116.html">水乡鼓乐涤尘心</a>　·　<a href="src/juben/116-ju.md">md</a><br>
-<b>第 117 集</b>　<a href="ju117.html">阴线高悬引狂潮</a>　·　<a href="src/juben/117-ju.md">md</a><br>
-<b>第 118 集</b>　<a href="ju118.html">高台沽货笑泪间</a>　·　<a href="src/juben/118-ju.md">md</a><br>
-<b>第 119 集</b>　<a href="ju119.html">阴线蓄势夜筹谋</a>　·　<a href="src/juben/119-ju.md">md</a><br>
-<b>第 120 集</b>　<a href="ju120.html">雨中哀乐倒仓时</a>　·　<a href="src/juben/120-ju.md">md</a><br>
-<b>第 121 集</b>　<a href="ju121.html">股海陰雲夢飛山</a>　·　<a href="src/juben/121-ju.md">md</a><br>
-<b>第 122 集</b>　<a href="ju122.html">晴空股海千层浪</a>　·　<a href="src/juben/122-ju.md">md</a><br>
-<b>第 123 集</b>　<a href="ju123.html">股海狂潮夜运筹</a>　·　<a href="src/juben/123-ju.md">md</a><br>
-<b>第 124 集</b>　<a href="ju124.html">晴日股海暗潮生</a>　·　<a href="src/juben/124-ju.md">md</a><br>
-<b>第 125 集</b>　<a href="ju125.html">夜释私仇心自宽</a>　·　<a href="src/juben/125-ju.md">md</a><br>
-<b>第 126 集</b>　<a href="ju126.html">古镇月明别宴长</a>　·　<a href="src/juben/126-ju.md">md</a><br>
-<b>第 127 集</b>　<a href="ju127.html">哀乐声中收巨阳</a>　·　<a href="src/juben/127-ju.md">md</a><br>
-<b>第 128 集</b>　<a href="ju128.html">一夕狂澜万家泪</a>　·　<a href="src/juben/128-ju.md">md</a><br>
-<b>第 129 集</b>　<a href="ju129.html">股海雪崩钟摆停</a>　·　<a href="src/juben/129-ju.md">md</a><br>
-<b>第 130 集</b>　<a href="ju130.html">泪别沪上熊途遥</a>　·　<a href="src/juben/130-ju.md">md</a><br>
-</p>
-</details>
-
+<b>第 31 集</b>　<a href="gb031.html">立项</a>　<span class="tag">原創</span>　·　<a href="src/juben180/031-ju.md">md</a><br>
+<b>第 32 集</b>　<a href="gb032.html">裂痕</a>　<span class="tag">原創</span>　·　<a href="src/juben180/032-ju.md">md</a><br>
+<b>第 33 集</b>　<a href="gb033.html">老胡的顾虑</a>　<span class="tag">原創</span>　·　<a href="src/juben180/033-ju.md">md</a><br>
+<b>第 34 集</b>　<a href="gb034.html">山子的抵触</a>　<span class="tag">原創</span>　·　<a href="src/juben180/034-ju.md">md</a><br>
+<b>第 35 集</b>　<a href="gb035.html">林知秋再访</a>　<span class="tag">原創</span>　·　<a href="src/juben180/035-ju.md">md</a><br>
+<b>第 36 集</b>　<a href="gb036.html">V0.1</a>　<span class="tag">原創</span>　·　<a href="src/juben180/036-ju.md">md</a><br>
+<b>第 37 集</b>　<a href="gb037.html">二期资金</a>　<span class="tag">原創</span>　·　<a href="src/juben180/037-ju.md">md</a><br>
+<b>第 38 集</b>　<a href="gb038.html">老家来电</a>　<span class="tag">原創</span>　·　<a href="src/juben180/038-ju.md">md</a><br>
+<b>第 39 集</b>　<a href="gb039.html">污染数据源</a>　<span class="tag">原創</span>　·　<a href="src/juben180/039-ju.md">md</a><br>
+<b>第 40 集</b>　<a href="gb040.html">降噪</a>　<span class="tag">原創</span>　·　<a href="src/juben180/040-ju.md">md</a><br>
+<b>第 41 集</b>　<a href="gb041.html">愧疚</a>　<span class="tag">原創</span>　·　<a href="src/juben180/041-ju.md">md</a><br>
+<b>第 42 集</b>　<a href="gb042.html">模拟盘验收</a>　<span class="tag">原創</span>　·　<a href="src/juben180/042-ju.md">md</a><br>
+<b>第 43 集</b>　<a href="gb043.html">实盘第一眼</a>　<span class="tag">原創</span>　·　<a href="src/juben180/043-ju.md">md</a><br>
+<b>第 44 集</b>　<a href="gb044.html">试攻</a>　<span class="tag">原創</span>　·　<a href="src/juben180/044-ju.md">md</a><br>
+<b>第 45 集</b>　<a href="gb045.html">跨境收款链</a>　<span class="tag">原創</span>　·　<a href="src/juben180/045-ju.md">md</a><br>
+<b>第 46 集</b>　<a href="gb046.html">阿凯的抉择</a>　<span class="tag">原創</span>　·　<a href="src/juben180/046-ju.md">md</a><br>
+<b>第 47 集</b>　<a href="gb047.html">摊牌之后</a>　<span class="tag">原創</span>　·　<a href="src/juben180/047-ju.md">md</a><br>
+<b>第 48 集</b>　<a href="gb048.html">反釣</a>　·　<a href="src/juben180/048-ju.md">md</a><br>
+<b>第 49 集</b>　<a href="gb049.html">假计划</a>　<span class="tag">原創</span>　·　<a href="src/juben180/049-ju.md">md</a><br>
+<b>第 50 集</b>　<a href="gb050.html">盘中收证</a>　<span class="tag">原創</span>　·　<a href="src/juben180/050-ju.md">md</a><br>
+<b>第 51 集</b>　<a href="gb051.html">阿凯的结局</a>　<span class="tag">原創</span>　·　<a href="src/juben180/051-ju.md">md</a><br>
+<b>第 52 集</b>　<a href="gb052.html">舆论反扑</a>　<span class="tag">原創</span>　·　<a href="src/juben180/052-ju.md">md</a><br>
+<b>第 53 集</b>　<a href="gb053.html">澄清</a>　·　<a href="src/juben180/053-ju.md">md</a><br>
+<b>第 54 集</b>　<a href="gb054.html">V0.2</a>　<span class="tag">原創</span>　·　<a href="src/juben180/054-ju.md">md</a><br>
+<b>第 55 集</b>　<a href="gb055.html">理念之争</a>　<span class="tag">原創</span>　·　<a href="src/juben180/055-ju.md">md</a><br>
+<b>第 56 集</b>　<a href="gb056.html">回鄉</a>　·　<a href="src/juben180/056-ju.md">md</a><br>
+<b>第 57 集</b>　<a href="gb057.html">新行情</a>　<span class="tag">原創</span>　·　<a href="src/juben180/057-ju.md">md</a><br>
+<b>第 58 集</b>　<a href="gb058.html">游资联手</a>　<span class="tag">原創</span>　·　<a href="src/juben180/058-ju.md">md</a><br>
+<b>第 59 集</b>　<a href="gb059.html">圈子流言</a>　<span class="tag">原創</span>　·　<a href="src/juben180/059-ju.md">md</a><br>
+<b>第 60 集</b>　<a href="gb060.html">代码刀锋</a>　<span class="tag">原創</span>　·　<a href="src/juben180/060-ju.md">md</a><br>
+</p></details>
+<details><summary>第三篇 全域操盤・內外博弈　第 61–90 集（30 集）</summary>
+<p class="dl">
+<b>第 61 集</b>　<a href="gb061.html">另一个赌场</a>　<span class="tag">原創</span>　·　<a href="src/juben180/061-ju.md">md</a><br>
+<b>第 62 集</b>　<a href="gb062.html">基差陷阱</a>　<span class="tag">原創</span>　·　<a href="src/juben180/062-ju.md">md</a><br>
+<b>第 63 集</b>　<a href="gb063.html">跨市场迭代</a>　<span class="tag">原創</span>　·　<a href="src/juben180/063-ju.md">md</a><br>
+<b>第 64 集</b>　<a href="gb064.html">要杠杆</a>　<span class="tag">原創</span>　·　<a href="src/juben180/064-ju.md">md</a><br>
+<b>第 65 集</b>　<a href="gb065.html">陳老太開戶</a>　·　<a href="src/juben180/065-ju.md">md</a><br>
+<b>第 66 集</b>　<a href="gb066.html">伦敦盘试探</a>　<span class="tag">原創</span>　·　<a href="src/juben180/066-ju.md">md</a><br>
+<b>第 67 集</b>　<a href="gb067.html">跨品种联动</a>　<span class="tag">原創</span>　·　<a href="src/juben180/067-ju.md">md</a><br>
+<b>第 68 集</b>　<a href="gb068.html">流动性陷阱</a>　<span class="tag">原創</span>　·　<a href="src/juben180/068-ju.md">md</a><br>
+<b>第 69 集</b>　<a href="gb069.html">黄金与汇率</a>　<span class="tag">原創</span>　·　<a href="src/juben180/069-ju.md">md</a><br>
+<b>第 70 集</b>　<a href="gb070.html">消息造勢</a>　·　<a href="src/juben180/070-ju.md">md</a><br>
+<b>第 71 集</b>　<a href="gb071.html">跨境难题</a>　<span class="tag">原創</span>　·　<a href="src/juben180/071-ju.md">md</a><br>
+<b>第 72 集</b>　<a href="gb072.html">压力测试</a>　<span class="tag">原創</span>　·　<a href="src/juben180/072-ju.md">md</a><br>
+<b>第 73 集</b>　<a href="gb073.html">第一次试仓</a>　<span class="tag">原創</span>　·　<a href="src/juben180/073-ju.md">md</a><br>
+<b>第 74 集</b>　<a href="gb074.html">夜盘惊魂</a>　<span class="tag">原創</span>　·　<a href="src/juben180/074-ju.md">md</a><br>
+<b>第 75 集</b>　<a href="gb075.html">爆倉前夜</a>　·　<a href="src/juben180/075-ju.md">md</a><br>
+<b>第 76 集</b>　<a href="gb076.html">紐約盤，強平潮</a>　·　<a href="src/juben180/076-ju.md">md</a><br>
+<b>第 77 集</b>　<a href="gb077.html">善後</a>　·　<a href="src/juben180/077-ju.md">md</a><br>
+<b>第 78 集</b>　<a href="gb078.html">连环跨市</a>　<span class="tag">原創</span>　·　<a href="src/juben180/078-ju.md">md</a><br>
+<b>第 79 集</b>　<a href="gb079.html">资讯可信度</a>　<span class="tag">原創</span>　·　<a href="src/juben180/079-ju.md">md</a><br>
+<b>第 80 集</b>　<a href="gb080.html">仓单博弈</a>　<span class="tag">原創</span>　·　<a href="src/juben180/080-ju.md">md</a><br>
+<b>第 81 集</b>　<a href="gb081.html">再次施压</a>　<span class="tag">原創</span>　·　<a href="src/juben180/081-ju.md">md</a><br>
+<b>第 82 集</b>　<a href="gb082.html">漂亮的陷阱</a>　<span class="tag">原創</span>　·　<a href="src/juben180/082-ju.md">md</a><br>
+<b>第 83 集</b>　<a href="gb083.html">现货调研</a>　<span class="tag">原創</span>　·　<a href="src/juben180/083-ju.md">md</a><br>
+<b>第 84 集</b>　<a href="gb084.html">宏观窗口</a>　<span class="tag">原創</span>　·　<a href="src/juben180/084-ju.md">md</a><br>
+<b>第 85 集</b>　<a href="gb085.html">数据落地</a>　<span class="tag">原創</span>　·　<a href="src/juben180/085-ju.md">md</a><br>
+<b>第 86 集</b>　<a href="gb086.html">后遗症</a>　<span class="tag">原創</span>　·　<a href="src/juben180/086-ju.md">md</a><br>
+<b>第 87 集</b>　<a href="gb087.html">黃土的提醒</a>　·　<a href="src/juben180/087-ju.md">md</a><br>
+<b>第 88 集</b>　<a href="gb088.html">资方分歧</a>　<span class="tag">原創</span>　·　<a href="src/juben180/088-ju.md">md</a><br>
+<b>第 89 集</b>　<a href="gb089.html">守住规则</a>　<span class="tag">原創</span>　·　<a href="src/juben180/089-ju.md">md</a><br>
+<b>第 90 集</b>　<a href="gb090.html">杠杆深渊</a>　<span class="tag">原創</span>　·　<a href="src/juben180/090-ju.md">md</a><br>
+</p></details>
+<details><summary>第四篇 國門死守・外資決戰　第 91–120 集（30 集）</summary>
+<p class="dl">
+<b>第 91 集</b>　<a href="gb091.html">围剿开始</a>　<span class="tag">原創</span>　·　<a href="src/juben180/091-ju.md">md</a><br>
+<b>第 92 集</b>　<a href="gb092.html">国门防线</a>　<span class="tag">原創</span>　·　<a href="src/juben180/092-ju.md">md</a><br>
+<b>第 93 集</b>　<a href="gb093.html">V3.0</a>　<span class="tag">原創</span>　·　<a href="src/juben180/093-ju.md">md</a><br>
+<b>第 94 集</b>　<a href="gb094.html">毒丸</a>　<span class="tag">原創</span>　·　<a href="src/juben180/094-ju.md">md</a><br>
+<b>第 95 集</b>　<a href="gb095.html">焦土</a>　<span class="tag">原創</span>　·　<a href="src/juben180/095-ju.md">md</a><br>
+<b>第 96 集</b>　<a href="gb096.html">离岸的刀</a>　<span class="tag">原創</span>　·　<a href="src/juben180/096-ju.md">md</a><br>
+<b>第 97 集</b>　<a href="gb097.html">内鬼的余波</a>　<span class="tag">原創</span>　·　<a href="src/juben180/097-ju.md">md</a><br>
+<b>第 98 集</b>　<a href="gb098.html">舆论第二战</a>　<span class="tag">原創</span>　·　<a href="src/juben180/098-ju.md">md</a><br>
+<b>第 99 集</b>　<a href="gb099.html">陳老太的葬禮</a>　·　<a href="src/juben180/099-ju.md">md</a><br>
+<b>第 100 集</b>　<a href="gb100.html">山子的蜕变</a>　<span class="tag">原創</span>　·　<a href="src/juben180/100-ju.md">md</a><br>
+<b>第 101 集</b>　<a href="gb101.html">小马的底线</a>　<span class="tag">原創</span>　·　<a href="src/juben180/101-ju.md">md</a><br>
+<b>第 102 集</b>　<a href="gb102.html">包围网</a>　<span class="tag">原創</span>　·　<a href="src/juben180/102-ju.md">md</a><br>
+<b>第 103 集</b>　<a href="gb103.html">铁律之夜</a>　<span class="tag">原創</span>　·　<a href="src/juben180/103-ju.md">md</a><br>
+<b>第 104 集</b>　<a href="gb104.html">伤亡</a>　<span class="tag">原創</span>　·　<a href="src/juben180/104-ju.md">md</a><br>
+<b>第 105 集</b>　<a href="gb105.html">返鄉</a>　·　<a href="src/juben180/105-ju.md">md</a><br>
+<b>第 106 集</b>　<a href="gb106.html">第一轮结束</a>　<span class="tag">原創</span>　·　<a href="src/juben180/106-ju.md">md</a><br>
+<b>第 107 集</b>　<a href="gb107.html">工具的边界</a>　<span class="tag">原創</span>　·　<a href="src/juben180/107-ju.md">md</a><br>
+<b>第 108 集</b>　<a href="gb108.html">千金一诺</a>　·　<a href="src/juben180/108-ju.md">md</a><br>
+<b>第 109 集</b>　<a href="gb109.html">离开的决定</a>　<span class="tag">原創</span>　·　<a href="src/juben180/109-ju.md">md</a><br>
+<b>第 110 集</b>　<a href="gb110.html">交接</a>　<span class="tag">原創</span>　·　<a href="src/juben180/110-ju.md">md</a><br>
+<b>第 111 集</b>　<a href="gb111.html">离岸</a>　<span class="tag">原創</span>　·　<a href="src/juben180/111-ju.md">md</a><br>
+<b>第 112 集</b>　<a href="gb112.html">华尔街的第一眼</a>　<span class="tag">原創</span>　·　<a href="src/juben180/112-ju.md">md</a><br>
+<b>第 113 集</b>　<a href="gb113.html">别人的规则</a>　<span class="tag">原創</span>　·　<a href="src/juben180/113-ju.md">md</a><br>
+<b>第 114 集</b>　<a href="gb114.html">做空者的午餐会</a>　<span class="tag">原創</span>　·　<a href="src/juben180/114-ju.md">md</a><br>
+<b>第 115 集</b>　<a href="gb115.html">美国的另一面</a>　<span class="tag">原創</span>　·　<a href="src/juben180/115-ju.md">md</a><br>
+<b>第 116 集</b>　<a href="gb116.html">加密的入口</a>　<span class="tag">原創</span>　·　<a href="src/juben180/116-ju.md">md</a><br>
+<b>第 117 集</b>　<a href="gb117.html">泡沫与饥民</a>　<span class="tag">原創</span>　·　<a href="src/juben180/117-ju.md">md</a><br>
+<b>第 118 集</b>　<a href="gb118.html">DCOGAI 的种子</a>　<span class="tag">原創</span>　·　<a href="src/juben180/118-ju.md">md</a><br>
+<b>第 119 集</b>　<a href="gb119.html">回國</a>　·　<a href="src/juben180/119-ju.md">md</a><br>
+<b>第 120 集</b>　<a href="gb120.html">守门</a>　<span class="tag">原創</span>　·　<a href="src/juben180/120-ju.md">md</a><br>
+</p></details>
+<details><summary>第五篇 離岸遁世・全球封神　第 121–150 集（30 集）</summary>
+<p class="dl">
+<b>第 121 集</b>　<a href="gb121.html">重返华尔街</a>　<span class="tag">原創</span>　·　<a href="src/juben180/121-ju.md">md</a><br>
+<b>第 122 集</b>　<a href="gb122.html">漂亮的回测</a>　<span class="tag">原創</span>　·　<a href="src/juben180/122-ju.md">md</a><br>
+<b>第 123 集</b>　<a href="gb123.html">伪量化</a>　<span class="tag">原創</span>　·　<a href="src/juben180/123-ju.md">md</a><br>
+<b>第 124 集</b>　<a href="gb124.html">信任的价格</a>　<span class="tag">原創</span>　·　<a href="src/juben180/124-ju.md">md</a><br>
+<b>第 125 集</b>　<a href="gb125.html">做空者的逻辑</a>　<span class="tag">原創</span>　·　<a href="src/juben180/125-ju.md">md</a><br>
+<b>第 126 集</b>　<a href="gb126.html">破产的城市</a>　<span class="tag">原創</span>　·　<a href="src/juben180/126-ju.md">md</a><br>
+<b>第 127 集</b>　<a href="gb127.html">苏敏</a>　<span class="tag">原創</span>　·　<a href="src/juben180/127-ju.md">md</a><br>
+<b>第 128 集</b>　<a href="gb128.html">伪市值管理</a>　<span class="tag">原創</span>　·　<a href="src/juben180/128-ju.md">md</a><br>
+<b>第 129 集</b>　<a href="gb129.html">加密黑洞</a>　<span class="tag">原創</span>　·　<a href="src/juben180/129-ju.md">md</a><br>
+<b>第 130 集</b>　<a href="gb130.html">插针</a>　<span class="tag">原創</span>　·　<a href="src/juben180/130-ju.md">md</a><br>
+<b>第 131 集</b>　<a href="gb131.html">125 倍</a>　<span class="tag">原創</span>　·　<a href="src/juben180/131-ju.md">md</a><br>
+<b>第 132 集</b>　<a href="gb132.html">归零</a>　<span class="tag">原創</span>　·　<a href="src/juben180/132-ju.md">md</a><br>
+<b>第 133 集</b>　<a href="gb133.html">募资</a>　<span class="tag">原創</span>　·　<a href="src/juben180/133-ju.md">md</a><br>
+<b>第 134 集</b>　<a href="gb134.html">被拒绝的资本</a>　<span class="tag">原創</span>　·　<a href="src/juben180/134-ju.md">md</a><br>
+<b>第 135 集</b>　<a href="gb135.html">小周的来信</a>　<span class="tag">原創</span>　·　<a href="src/juben180/135-ju.md">md</a><br>
+<b>第 136 集</b>　<a href="gb136.html">回不去的人</a>　<span class="tag">原創</span>　·　<a href="src/juben180/136-ju.md">md</a><br>
+<b>第 137 集</b>　<a href="gb137.html">林知秋的夜</a>　<span class="tag">原創</span>　·　<a href="src/juben180/137-ju.md">md</a><br>
+<b>第 138 集</b>　<a href="gb138.html">回鄉</a>　·　<a href="src/juben180/138-ju.md">md</a><br>
+<b>第 139 集</b>　<a href="gb139.html">一碗麵，兩個蛋</a>　·　<a href="src/juben180/139-ju.md">md</a><br>
+<b>第 140 集</b>　<a href="gb140.html">第一支团队</a>　<span class="tag">原創</span>　·　<a href="src/juben180/140-ju.md">md</a><br>
+<b>第 141 集</b>　<a href="gb141.html">误报</a>　<span class="tag">原創</span>　·　<a href="src/juben180/141-ju.md">md</a><br>
+<b>第 142 集</b>　<a href="gb142.html">苏敏的抉择</a>　<span class="tag">原創</span>　·　<a href="src/juben180/142-ju.md">md</a><br>
+<b>第 143 集</b>　<a href="gb143.html">证据闭环</a>　<span class="tag">原創</span>　·　<a href="src/juben180/143-ju.md">md</a><br>
+<b>第 144 集</b>　<a href="gb144.html">大 V 失声</a>　<span class="tag">原創</span>　·　<a href="src/juben180/144-ju.md">md</a><br>
+<b>第 145 集</b>　<a href="gb145.html">苏敏的结局</a>　<span class="tag">原創</span>　·　<a href="src/juben180/145-ju.md">md</a><br>
+<b>第 146 集</b>　<a href="gb146.html">DCOGAI V1.0</a>　<span class="tag">原創</span>　·　<a href="src/juben180/146-ju.md">md</a><br>
+<b>第 147 集</b>　<a href="gb147.html">凯恩的新局</a>　<span class="tag">原創</span>　·　<a href="src/juben180/147-ju.md">md</a><br>
+<b>第 148 集</b>　<a href="gb148.html">老江湖的话</a>　<span class="tag">原創</span>　·　<a href="src/juben180/148-ju.md">md</a><br>
+<b>第 149 集</b>　<a href="gb149.html">出征前夜</a>　<span class="tag">原創</span>　·　<a href="src/juben180/149-ju.md">md</a><br>
+<b>第 150 集</b>　<a href="gb150.html">壳</a>　<span class="tag">原創</span>　·　<a href="src/juben180/150-ju.md">md</a><br>
+</p></details>
+<details><summary>第六篇 幣海定鼎・DCOGAI 歸宗　第 151–180 集（30 集）</summary>
+<p class="dl">
+<b>第 151 集</b>　<a href="gb151.html">看不见的手</a>　<span class="tag">原創</span>　·　<a href="src/juben180/151-ju.md">md</a><br>
+<b>第 152 集</b>　<a href="gb152.html">量化壳矩阵</a>　<span class="tag">原創</span>　·　<a href="src/juben180/152-ju.md">md</a><br>
+<b>第 153 集</b>　<a href="gb153.html">订单切片</a>　<span class="tag">原創</span>　·　<a href="src/juben180/153-ju.md">md</a><br>
+<b>第 154 集</b>　<a href="gb154.html">ETF 翘翘板</a>　<span class="tag">原創</span>　·　<a href="src/juben180/154-ju.md">md</a><br>
+<b>第 155 集</b>　<a href="gb155.html">陈默</a>　<span class="tag">原創</span>　·　<a href="src/juben180/155-ju.md">md</a><br>
+<b>第 156 集</b>　<a href="gb156.html">噪声伪装</a>　<span class="tag">原創</span>　·　<a href="src/juben180/156-ju.md">md</a><br>
+<b>第 157 集</b>　<a href="gb157.html">期现耦合</a>　<span class="tag">原創</span>　·　<a href="src/juben180/157-ju.md">md</a><br>
+<b>第 158 集</b>　<a href="gb158.html">金钱豹</a>　<span class="tag">原創</span>　·　<a href="src/juben180/158-ju.md">md</a><br>
+<b>第 159 集</b>　<a href="gb159.html">云主机的痕迹</a>　<span class="tag">原創</span>　·　<a href="src/juben180/159-ju.md">md</a><br>
+<b>第 160 集</b>　<a href="gb160.html">陈默的求证</a>　<span class="tag">原創</span>　·　<a href="src/juben180/160-ju.md">md</a><br>
+<b>第 161 集</b>　<a href="gb161.html">报备的外壳</a>　<span class="tag">原創</span>　·　<a href="src/juben180/161-ju.md">md</a><br>
+<b>第 162 集</b>　<a href="gb162.html">轮动收割</a>　<span class="tag">原創</span>　·　<a href="src/juben180/162-ju.md">md</a><br>
+<b>第 163 集</b>　<a href="gb163.html">撤单闪电战</a>　<span class="tag">原創</span>　·　<a href="src/juben180/163-ju.md">md</a><br>
+<b>第 164 集</b>　<a href="gb164.html">陈默的底线</a>　<span class="tag">原創</span>　·　<a href="src/juben180/164-ju.md">md</a><br>
+<b>第 165 集</b>　<a href="gb165.html">源码里的秘密</a>　<span class="tag">原創</span>　·　<a href="src/juben180/165-ju.md">md</a><br>
+<b>第 166 集</b>　<a href="gb166.html">收网</a>　<span class="tag">原創</span>　·　<a href="src/juben180/166-ju.md">md</a><br>
+<b>第 167 集</b>　<a href="gb167.html">算法的供词</a>　<span class="tag">原創</span>　·　<a href="src/juben180/167-ju.md">md</a><br>
+<b>第 168 集</b>　<a href="gb168.html">清算</a>　<span class="tag">原創</span>　·　<a href="src/juben180/168-ju.md">md</a><br>
+<b>第 169 集</b>　<a href="gb169.html">归途</a>　<span class="tag">原創</span>　·　<a href="src/juben180/169-ju.md">md</a><br>
+<b>第 170 集</b>　<a href="gb170.html">交易者的功课</a>　<span class="tag">原創</span>　·　<a href="src/juben180/170-ju.md">md</a><br>
+<b>第 171 集</b>　<a href="gb171.html">新的代码</a>　<span class="tag">原創</span>　·　<a href="src/juben180/171-ju.md">md</a><br>
+<b>第 172 集</b>　<a href="gb172.html">輸贏之外</a>　·　<a href="src/juben180/172-ju.md">md</a><br>
+<b>第 173 集</b>　<a href="gb173.html">赛道幻象</a>　<span class="tag">原創</span>　·　<a href="src/juben180/173-ju.md">md</a><br>
+<b>第 174 集</b>　<a href="gb174.html">盘眼的极限</a>　<span class="tag">原創</span>　·　<a href="src/juben180/174-ju.md">md</a><br>
+<b>第 175 集</b>　<a href="gb175.html">证人的代价</a>　<span class="tag">原創</span>　·　<a href="src/juben180/175-ju.md">md</a><br>
+<b>第 176 集</b>　<a href="gb176.html">模型不会心软</a>　<span class="tag">原創</span>　·　<a href="src/juben180/176-ju.md">md</a><br>
+<b>第 177 集</b>　<a href="gb177.html">散户的铠甲</a>　<span class="tag">原創</span>　·　<a href="src/juben180/177-ju.md">md</a><br>
+<b>第 178 集</b>　<a href="gb178.html">會見</a>　·　<a href="src/juben180/178-ju.md">md</a><br>
+<b>第 179 集</b>　<a href="gb179.html">风起</a>　<span class="tag">原創</span>　·　<a href="src/juben180/179-ju.md">md</a><br>
+<b>第 180 集</b>　<a href="gb180.html">定價</a>　·　<a href="src/juben180/180-ju.md">md</a><br>
+</p></details>
 <h2>人物定檔表 V1.0（鎖死版）</h2>
 <p><b>每集寫之前先調用這張卡</b>：人物外形、性格、語言、關係、時間線不許漂移。
 11 核心人物＋5 功能角色，每人一張定妝卡（形象鎖 / 聲音鎖 / 禁改），
@@ -963,6 +1023,546 @@ MD_PAGES = [
     ("duhougan-01.md", "duhougan-01.html",
      "《股路不归》读后感（一）｜股海无归途，归处有道义 · DCOGAI 研发团队",
      "原著读后：坐庄的底层逻辑、道与术的次序、王红军这个人物身上的道义底色。"),
+    ("juben180/001-ju.md", "gb001.html",
+     "第 1 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 1 集：场次、对白、景别、原文依据。"),
+    ("juben180/002-ju.md", "gb002.html",
+     "第 2 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 2 集：场次、对白、景别、原文依据。"),
+    ("juben180/003-ju.md", "gb003.html",
+     "第 3 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 3 集：场次、对白、景别、原文依据。"),
+    ("juben180/004-ju.md", "gb004.html",
+     "第 4 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 4 集：场次、对白、景别、原文依据。"),
+    ("juben180/005-ju.md", "gb005.html",
+     "第 5 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 5 集：场次、对白、景别、原文依据。"),
+    ("juben180/006-ju.md", "gb006.html",
+     "第 6 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 6 集：场次、对白、景别、原文依据。"),
+    ("juben180/007-ju.md", "gb007.html",
+     "第 7 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 7 集：场次、对白、景别、原文依据。"),
+    ("juben180/008-ju.md", "gb008.html",
+     "第 8 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 8 集：场次、对白、景别、原文依据。"),
+    ("juben180/009-ju.md", "gb009.html",
+     "第 9 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 9 集：场次、对白、景别、原文依据。"),
+    ("juben180/010-ju.md", "gb010.html",
+     "第 10 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 10 集：场次、对白、景别、原文依据。"),
+    ("juben180/011-ju.md", "gb011.html",
+     "第 11 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 11 集：场次、对白、景别、原文依据。"),
+    ("juben180/012-ju.md", "gb012.html",
+     "第 12 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 12 集：场次、对白、景别、原文依据。"),
+    ("juben180/013-ju.md", "gb013.html",
+     "第 13 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 13 集：场次、对白、景别、原文依据。"),
+    ("juben180/014-ju.md", "gb014.html",
+     "第 14 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 14 集：场次、对白、景别、原文依据。"),
+    ("juben180/015-ju.md", "gb015.html",
+     "第 15 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 15 集：场次、对白、景别、原文依据。"),
+    ("juben180/016-ju.md", "gb016.html",
+     "第 16 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 16 集：场次、对白、景别、原文依据。"),
+    ("juben180/017-ju.md", "gb017.html",
+     "第 17 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 17 集：场次、对白、景别、原文依据。"),
+    ("juben180/018-ju.md", "gb018.html",
+     "第 18 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 18 集：场次、对白、景别、原文依据。"),
+    ("juben180/019-ju.md", "gb019.html",
+     "第 19 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 19 集：场次、对白、景别、原文依据。"),
+    ("juben180/020-ju.md", "gb020.html",
+     "第 20 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 20 集：场次、对白、景别、原文依据。"),
+    ("juben180/021-ju.md", "gb021.html",
+     "第 21 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 21 集：场次、对白、景别、原文依据。"),
+    ("juben180/022-ju.md", "gb022.html",
+     "第 22 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 22 集：场次、对白、景别、原文依据。"),
+    ("juben180/023-ju.md", "gb023.html",
+     "第 23 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 23 集：场次、对白、景别、原文依据。"),
+    ("juben180/024-ju.md", "gb024.html",
+     "第 24 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 24 集：场次、对白、景别、原文依据。"),
+    ("juben180/025-ju.md", "gb025.html",
+     "第 25 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 25 集：场次、对白、景别、原文依据。"),
+    ("juben180/026-ju.md", "gb026.html",
+     "第 26 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 26 集：场次、对白、景别、原文依据。"),
+    ("juben180/027-ju.md", "gb027.html",
+     "第 27 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 27 集：场次、对白、景别、原文依据。"),
+    ("juben180/028-ju.md", "gb028.html",
+     "第 28 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 28 集：场次、对白、景别、原文依据。"),
+    ("juben180/029-ju.md", "gb029.html",
+     "第 29 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 29 集：场次、对白、景别、原文依据。"),
+    ("juben180/030-ju.md", "gb030.html",
+     "第 30 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 30 集：场次、对白、景别、原文依据。"),
+    ("juben180/031-ju.md", "gb031.html",
+     "第 31 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 31 集：场次、对白、景别、原文依据。"),
+    ("juben180/032-ju.md", "gb032.html",
+     "第 32 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 32 集：场次、对白、景别、原文依据。"),
+    ("juben180/033-ju.md", "gb033.html",
+     "第 33 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 33 集：场次、对白、景别、原文依据。"),
+    ("juben180/034-ju.md", "gb034.html",
+     "第 34 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 34 集：场次、对白、景别、原文依据。"),
+    ("juben180/035-ju.md", "gb035.html",
+     "第 35 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 35 集：场次、对白、景别、原文依据。"),
+    ("juben180/036-ju.md", "gb036.html",
+     "第 36 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 36 集：场次、对白、景别、原文依据。"),
+    ("juben180/037-ju.md", "gb037.html",
+     "第 37 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 37 集：场次、对白、景别、原文依据。"),
+    ("juben180/038-ju.md", "gb038.html",
+     "第 38 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 38 集：场次、对白、景别、原文依据。"),
+    ("juben180/039-ju.md", "gb039.html",
+     "第 39 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 39 集：场次、对白、景别、原文依据。"),
+    ("juben180/040-ju.md", "gb040.html",
+     "第 40 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 40 集：场次、对白、景别、原文依据。"),
+    ("juben180/041-ju.md", "gb041.html",
+     "第 41 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 41 集：场次、对白、景别、原文依据。"),
+    ("juben180/042-ju.md", "gb042.html",
+     "第 42 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 42 集：场次、对白、景别、原文依据。"),
+    ("juben180/043-ju.md", "gb043.html",
+     "第 43 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 43 集：场次、对白、景别、原文依据。"),
+    ("juben180/044-ju.md", "gb044.html",
+     "第 44 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 44 集：场次、对白、景别、原文依据。"),
+    ("juben180/045-ju.md", "gb045.html",
+     "第 45 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 45 集：场次、对白、景别、原文依据。"),
+    ("juben180/046-ju.md", "gb046.html",
+     "第 46 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 46 集：场次、对白、景别、原文依据。"),
+    ("juben180/047-ju.md", "gb047.html",
+     "第 47 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 47 集：场次、对白、景别、原文依据。"),
+    ("juben180/048-ju.md", "gb048.html",
+     "第 48 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 48 集：场次、对白、景别、原文依据。"),
+    ("juben180/049-ju.md", "gb049.html",
+     "第 49 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 49 集：场次、对白、景别、原文依据。"),
+    ("juben180/050-ju.md", "gb050.html",
+     "第 50 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 50 集：场次、对白、景别、原文依据。"),
+    ("juben180/051-ju.md", "gb051.html",
+     "第 51 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 51 集：场次、对白、景别、原文依据。"),
+    ("juben180/052-ju.md", "gb052.html",
+     "第 52 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 52 集：场次、对白、景别、原文依据。"),
+    ("juben180/053-ju.md", "gb053.html",
+     "第 53 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 53 集：场次、对白、景别、原文依据。"),
+    ("juben180/054-ju.md", "gb054.html",
+     "第 54 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 54 集：场次、对白、景别、原文依据。"),
+    ("juben180/055-ju.md", "gb055.html",
+     "第 55 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 55 集：场次、对白、景别、原文依据。"),
+    ("juben180/056-ju.md", "gb056.html",
+     "第 56 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 56 集：场次、对白、景别、原文依据。"),
+    ("juben180/057-ju.md", "gb057.html",
+     "第 57 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 57 集：场次、对白、景别、原文依据。"),
+    ("juben180/058-ju.md", "gb058.html",
+     "第 58 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 58 集：场次、对白、景别、原文依据。"),
+    ("juben180/059-ju.md", "gb059.html",
+     "第 59 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 59 集：场次、对白、景别、原文依据。"),
+    ("juben180/060-ju.md", "gb060.html",
+     "第 60 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 60 集：场次、对白、景别、原文依据。"),
+    ("juben180/061-ju.md", "gb061.html",
+     "第 61 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 61 集：场次、对白、景别、原文依据。"),
+    ("juben180/062-ju.md", "gb062.html",
+     "第 62 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 62 集：场次、对白、景别、原文依据。"),
+    ("juben180/063-ju.md", "gb063.html",
+     "第 63 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 63 集：场次、对白、景别、原文依据。"),
+    ("juben180/064-ju.md", "gb064.html",
+     "第 64 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 64 集：场次、对白、景别、原文依据。"),
+    ("juben180/065-ju.md", "gb065.html",
+     "第 65 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 65 集：场次、对白、景别、原文依据。"),
+    ("juben180/066-ju.md", "gb066.html",
+     "第 66 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 66 集：场次、对白、景别、原文依据。"),
+    ("juben180/067-ju.md", "gb067.html",
+     "第 67 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 67 集：场次、对白、景别、原文依据。"),
+    ("juben180/068-ju.md", "gb068.html",
+     "第 68 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 68 集：场次、对白、景别、原文依据。"),
+    ("juben180/069-ju.md", "gb069.html",
+     "第 69 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 69 集：场次、对白、景别、原文依据。"),
+    ("juben180/070-ju.md", "gb070.html",
+     "第 70 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 70 集：场次、对白、景别、原文依据。"),
+    ("juben180/071-ju.md", "gb071.html",
+     "第 71 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 71 集：场次、对白、景别、原文依据。"),
+    ("juben180/072-ju.md", "gb072.html",
+     "第 72 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 72 集：场次、对白、景别、原文依据。"),
+    ("juben180/073-ju.md", "gb073.html",
+     "第 73 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 73 集：场次、对白、景别、原文依据。"),
+    ("juben180/074-ju.md", "gb074.html",
+     "第 74 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 74 集：场次、对白、景别、原文依据。"),
+    ("juben180/075-ju.md", "gb075.html",
+     "第 75 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 75 集：场次、对白、景别、原文依据。"),
+    ("juben180/076-ju.md", "gb076.html",
+     "第 76 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 76 集：场次、对白、景别、原文依据。"),
+    ("juben180/077-ju.md", "gb077.html",
+     "第 77 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 77 集：场次、对白、景别、原文依据。"),
+    ("juben180/078-ju.md", "gb078.html",
+     "第 78 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 78 集：场次、对白、景别、原文依据。"),
+    ("juben180/079-ju.md", "gb079.html",
+     "第 79 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 79 集：场次、对白、景别、原文依据。"),
+    ("juben180/080-ju.md", "gb080.html",
+     "第 80 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 80 集：场次、对白、景别、原文依据。"),
+    ("juben180/081-ju.md", "gb081.html",
+     "第 81 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 81 集：场次、对白、景别、原文依据。"),
+    ("juben180/082-ju.md", "gb082.html",
+     "第 82 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 82 集：场次、对白、景别、原文依据。"),
+    ("juben180/083-ju.md", "gb083.html",
+     "第 83 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 83 集：场次、对白、景别、原文依据。"),
+    ("juben180/084-ju.md", "gb084.html",
+     "第 84 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 84 集：场次、对白、景别、原文依据。"),
+    ("juben180/085-ju.md", "gb085.html",
+     "第 85 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 85 集：场次、对白、景别、原文依据。"),
+    ("juben180/086-ju.md", "gb086.html",
+     "第 86 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 86 集：场次、对白、景别、原文依据。"),
+    ("juben180/087-ju.md", "gb087.html",
+     "第 87 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 87 集：场次、对白、景别、原文依据。"),
+    ("juben180/088-ju.md", "gb088.html",
+     "第 88 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 88 集：场次、对白、景别、原文依据。"),
+    ("juben180/089-ju.md", "gb089.html",
+     "第 89 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 89 集：场次、对白、景别、原文依据。"),
+    ("juben180/090-ju.md", "gb090.html",
+     "第 90 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 90 集：场次、对白、景别、原文依据。"),
+    ("juben180/091-ju.md", "gb091.html",
+     "第 91 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 91 集：场次、对白、景别、原文依据。"),
+    ("juben180/092-ju.md", "gb092.html",
+     "第 92 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 92 集：场次、对白、景别、原文依据。"),
+    ("juben180/093-ju.md", "gb093.html",
+     "第 93 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 93 集：场次、对白、景别、原文依据。"),
+    ("juben180/094-ju.md", "gb094.html",
+     "第 94 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 94 集：场次、对白、景别、原文依据。"),
+    ("juben180/095-ju.md", "gb095.html",
+     "第 95 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 95 集：场次、对白、景别、原文依据。"),
+    ("juben180/096-ju.md", "gb096.html",
+     "第 96 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 96 集：场次、对白、景别、原文依据。"),
+    ("juben180/097-ju.md", "gb097.html",
+     "第 97 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 97 集：场次、对白、景别、原文依据。"),
+    ("juben180/098-ju.md", "gb098.html",
+     "第 98 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 98 集：场次、对白、景别、原文依据。"),
+    ("juben180/099-ju.md", "gb099.html",
+     "第 99 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 99 集：场次、对白、景别、原文依据。"),
+    ("juben180/100-ju.md", "gb100.html",
+     "第 100 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 100 集：场次、对白、景别、原文依据。"),
+    ("juben180/101-ju.md", "gb101.html",
+     "第 101 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 101 集：场次、对白、景别、原文依据。"),
+    ("juben180/102-ju.md", "gb102.html",
+     "第 102 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 102 集：场次、对白、景别、原文依据。"),
+    ("juben180/103-ju.md", "gb103.html",
+     "第 103 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 103 集：场次、对白、景别、原文依据。"),
+    ("juben180/104-ju.md", "gb104.html",
+     "第 104 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 104 集：场次、对白、景别、原文依据。"),
+    ("juben180/105-ju.md", "gb105.html",
+     "第 105 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 105 集：场次、对白、景别、原文依据。"),
+    ("juben180/106-ju.md", "gb106.html",
+     "第 106 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 106 集：场次、对白、景别、原文依据。"),
+    ("juben180/107-ju.md", "gb107.html",
+     "第 107 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 107 集：场次、对白、景别、原文依据。"),
+    ("juben180/108-ju.md", "gb108.html",
+     "第 108 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 108 集：场次、对白、景别、原文依据。"),
+    ("juben180/109-ju.md", "gb109.html",
+     "第 109 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 109 集：场次、对白、景别、原文依据。"),
+    ("juben180/110-ju.md", "gb110.html",
+     "第 110 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 110 集：场次、对白、景别、原文依据。"),
+    ("juben180/111-ju.md", "gb111.html",
+     "第 111 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 111 集：场次、对白、景别、原文依据。"),
+    ("juben180/112-ju.md", "gb112.html",
+     "第 112 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 112 集：场次、对白、景别、原文依据。"),
+    ("juben180/113-ju.md", "gb113.html",
+     "第 113 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 113 集：场次、对白、景别、原文依据。"),
+    ("juben180/114-ju.md", "gb114.html",
+     "第 114 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 114 集：场次、对白、景别、原文依据。"),
+    ("juben180/115-ju.md", "gb115.html",
+     "第 115 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 115 集：场次、对白、景别、原文依据。"),
+    ("juben180/116-ju.md", "gb116.html",
+     "第 116 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 116 集：场次、对白、景别、原文依据。"),
+    ("juben180/117-ju.md", "gb117.html",
+     "第 117 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 117 集：场次、对白、景别、原文依据。"),
+    ("juben180/118-ju.md", "gb118.html",
+     "第 118 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 118 集：场次、对白、景别、原文依据。"),
+    ("juben180/119-ju.md", "gb119.html",
+     "第 119 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 119 集：场次、对白、景别、原文依据。"),
+    ("juben180/120-ju.md", "gb120.html",
+     "第 120 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 120 集：场次、对白、景别、原文依据。"),
+    ("juben180/121-ju.md", "gb121.html",
+     "第 121 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 121 集：场次、对白、景别、原文依据。"),
+    ("juben180/122-ju.md", "gb122.html",
+     "第 122 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 122 集：场次、对白、景别、原文依据。"),
+    ("juben180/123-ju.md", "gb123.html",
+     "第 123 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 123 集：场次、对白、景别、原文依据。"),
+    ("juben180/124-ju.md", "gb124.html",
+     "第 124 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 124 集：场次、对白、景别、原文依据。"),
+    ("juben180/125-ju.md", "gb125.html",
+     "第 125 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 125 集：场次、对白、景别、原文依据。"),
+    ("juben180/126-ju.md", "gb126.html",
+     "第 126 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 126 集：场次、对白、景别、原文依据。"),
+    ("juben180/127-ju.md", "gb127.html",
+     "第 127 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 127 集：场次、对白、景别、原文依据。"),
+    ("juben180/128-ju.md", "gb128.html",
+     "第 128 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 128 集：场次、对白、景别、原文依据。"),
+    ("juben180/129-ju.md", "gb129.html",
+     "第 129 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 129 集：场次、对白、景别、原文依据。"),
+    ("juben180/130-ju.md", "gb130.html",
+     "第 130 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 130 集：场次、对白、景别、原文依据。"),
+    ("juben180/131-ju.md", "gb131.html",
+     "第 131 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 131 集：场次、对白、景别、原文依据。"),
+    ("juben180/132-ju.md", "gb132.html",
+     "第 132 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 132 集：场次、对白、景别、原文依据。"),
+    ("juben180/133-ju.md", "gb133.html",
+     "第 133 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 133 集：场次、对白、景别、原文依据。"),
+    ("juben180/134-ju.md", "gb134.html",
+     "第 134 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 134 集：场次、对白、景别、原文依据。"),
+    ("juben180/135-ju.md", "gb135.html",
+     "第 135 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 135 集：场次、对白、景别、原文依据。"),
+    ("juben180/136-ju.md", "gb136.html",
+     "第 136 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 136 集：场次、对白、景别、原文依据。"),
+    ("juben180/137-ju.md", "gb137.html",
+     "第 137 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 137 集：场次、对白、景别、原文依据。"),
+    ("juben180/138-ju.md", "gb138.html",
+     "第 138 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 138 集：场次、对白、景别、原文依据。"),
+    ("juben180/139-ju.md", "gb139.html",
+     "第 139 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 139 集：场次、对白、景别、原文依据。"),
+    ("juben180/140-ju.md", "gb140.html",
+     "第 140 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 140 集：场次、对白、景别、原文依据。"),
+    ("juben180/141-ju.md", "gb141.html",
+     "第 141 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 141 集：场次、对白、景别、原文依据。"),
+    ("juben180/142-ju.md", "gb142.html",
+     "第 142 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 142 集：场次、对白、景别、原文依据。"),
+    ("juben180/143-ju.md", "gb143.html",
+     "第 143 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 143 集：场次、对白、景别、原文依据。"),
+    ("juben180/144-ju.md", "gb144.html",
+     "第 144 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 144 集：场次、对白、景别、原文依据。"),
+    ("juben180/145-ju.md", "gb145.html",
+     "第 145 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 145 集：场次、对白、景别、原文依据。"),
+    ("juben180/146-ju.md", "gb146.html",
+     "第 146 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 146 集：场次、对白、景别、原文依据。"),
+    ("juben180/147-ju.md", "gb147.html",
+     "第 147 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 147 集：场次、对白、景别、原文依据。"),
+    ("juben180/148-ju.md", "gb148.html",
+     "第 148 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 148 集：场次、对白、景别、原文依据。"),
+    ("juben180/149-ju.md", "gb149.html",
+     "第 149 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 149 集：场次、对白、景别、原文依据。"),
+    ("juben180/150-ju.md", "gb150.html",
+     "第 150 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 150 集：场次、对白、景别、原文依据。"),
+    ("juben180/151-ju.md", "gb151.html",
+     "第 151 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 151 集：场次、对白、景别、原文依据。"),
+    ("juben180/152-ju.md", "gb152.html",
+     "第 152 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 152 集：场次、对白、景别、原文依据。"),
+    ("juben180/153-ju.md", "gb153.html",
+     "第 153 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 153 集：场次、对白、景别、原文依据。"),
+    ("juben180/154-ju.md", "gb154.html",
+     "第 154 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 154 集：场次、对白、景别、原文依据。"),
+    ("juben180/155-ju.md", "gb155.html",
+     "第 155 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 155 集：场次、对白、景别、原文依据。"),
+    ("juben180/156-ju.md", "gb156.html",
+     "第 156 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 156 集：场次、对白、景别、原文依据。"),
+    ("juben180/157-ju.md", "gb157.html",
+     "第 157 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 157 集：场次、对白、景别、原文依据。"),
+    ("juben180/158-ju.md", "gb158.html",
+     "第 158 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 158 集：场次、对白、景别、原文依据。"),
+    ("juben180/159-ju.md", "gb159.html",
+     "第 159 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 159 集：场次、对白、景别、原文依据。"),
+    ("juben180/160-ju.md", "gb160.html",
+     "第 160 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 160 集：场次、对白、景别、原文依据。"),
+    ("juben180/161-ju.md", "gb161.html",
+     "第 161 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 161 集：场次、对白、景别、原文依据。"),
+    ("juben180/162-ju.md", "gb162.html",
+     "第 162 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 162 集：场次、对白、景别、原文依据。"),
+    ("juben180/163-ju.md", "gb163.html",
+     "第 163 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 163 集：场次、对白、景别、原文依据。"),
+    ("juben180/164-ju.md", "gb164.html",
+     "第 164 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 164 集：场次、对白、景别、原文依据。"),
+    ("juben180/165-ju.md", "gb165.html",
+     "第 165 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 165 集：场次、对白、景别、原文依据。"),
+    ("juben180/166-ju.md", "gb166.html",
+     "第 166 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 166 集：场次、对白、景别、原文依据。"),
+    ("juben180/167-ju.md", "gb167.html",
+     "第 167 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 167 集：场次、对白、景别、原文依据。"),
+    ("juben180/168-ju.md", "gb168.html",
+     "第 168 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 168 集：场次、对白、景别、原文依据。"),
+    ("juben180/169-ju.md", "gb169.html",
+     "第 169 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 169 集：场次、对白、景别、原文依据。"),
+    ("juben180/170-ju.md", "gb170.html",
+     "第 170 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 170 集：场次、对白、景别、原文依据。"),
+    ("juben180/171-ju.md", "gb171.html",
+     "第 171 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 171 集：场次、对白、景别、原文依据。"),
+    ("juben180/172-ju.md", "gb172.html",
+     "第 172 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 172 集：场次、对白、景别、原文依据。"),
+    ("juben180/173-ju.md", "gb173.html",
+     "第 173 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 173 集：场次、对白、景别、原文依据。"),
+    ("juben180/174-ju.md", "gb174.html",
+     "第 174 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 174 集：场次、对白、景别、原文依据。"),
+    ("juben180/175-ju.md", "gb175.html",
+     "第 175 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 175 集：场次、对白、景别、原文依据。"),
+    ("juben180/176-ju.md", "gb176.html",
+     "第 176 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 176 集：场次、对白、景别、原文依据。"),
+    ("juben180/177-ju.md", "gb177.html",
+     "第 177 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 177 集：场次、对白、景别、原文依据。"),
+    ("juben180/178-ju.md", "gb178.html",
+     "第 178 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 178 集：场次、对白、景别、原文依据。"),
+    ("juben180/179-ju.md", "gb179.html",
+     "第 179 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 179 集：场次、对白、景别、原文依据。"),
+    ("juben180/180-ju.md", "gb180.html",
+     "第 180 集对白剧本 · 《股路不归》180 集",
+     "180 集竖屏短剧第 180 集：场次、对白、景别、原文依据。"),
 ]
 
 
