@@ -27,7 +27,7 @@
 > EN: cinematic portrait, Chinese man, about 25 years old, lean, short black hair, high cheekbones, calm cold eyes, thin lips, dark navy suit no tie, standing in a dark trading room lit only by monitor glow, low saturation, 35mm film grain, shot on ARRI, 85mm f/1.8, three-quarter view, neutral expression  
 > 中文補充：陝北人，瘦，眼神沉靜疏離；不笑；不戴眼鏡；手指修長。
 
-**王老实（60+，黃土老農）**：溝壑臉、羊皮襖、旱煙袋、手背青筋、眼神渾濁但直。  
+**王朴实（60+，黃土老農）**：溝壑臉、羊皮襖、旱煙袋、手背青筋、眼神渾濁但直。  
 **王秀蓮（二姐，30+）**：藍布褂、髮髻、手粗糙、眼神溫厚。  
 **陳老太（70，散戶）**：灰白短髮、深色外套、老花鏡掛繩、攥存摺的手。  
 **少年王红军（8 歲）**：瘦小、補丁褂、眼睛大而黑。
@@ -66,11 +66,11 @@ S1 黃土溝壑（大遠景，風沙）｜S2 機構操盤室（數十屏，暗�
 
 ### 段 3｜0:12–0:30｜窯洞・家訓（18.0s）
 
-- **子鏡**：G 窯洞全景 5s｜H 王老实中景 6s｜I 少年聽 4s｜J 油燈特寫 3s
+- **子鏡**：G 窯洞全景 5s｜H 王朴实中景 6s｜I 少年聽 4s｜J 油燈特寫 3s
 - **運鏡**：G 固定（對稱構圖，門框為畫框）｜H 固定｜I 緩推｜J 固定
-- **畫面**：土坯牆、炕、油燈；王老实坐木凳抽旱煙，煙霧斜升；少年王红军瘦小坐在炕沿，補丁褂；二姐在旁縫衣。
+- **畫面**：土坯牆、炕、油燈；王朴实坐木凳抽旱煙，煙霧斜升；少年王红军瘦小坐在炕沿，補丁褂；二姐在旁縫衣。
 - **台詞**  
-  王老实（慢，沙啞）：「小軍，記牢。一袋錢搭在肩膀上，人長錢短。做人，義永遠在錢前面。」
+  王朴实（慢，沙啞）：「小軍，記牢。一袋錢搭在肩膀上，人長錢短。做人，義永遠在錢前面。」
 - **音效**：窯洞外風聲（悶）、旱煙「呼嚕」、針線穿布聲。
 - **後期合成層**：**無**（這一整段是「乾淨」的，是全劇唯一的無 UI 空間，要留白）。
 - **提示詞** EN: cave dwelling interior on the Loess Plateau, oil lamp warm 2800K, old farmer smoking a long pipe, teen boy in patched jacket sitting on kang, sister sewing, symmetrical framing through wooden door frame, 35mm, shallow warm light, film grain
